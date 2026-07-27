@@ -20,13 +20,6 @@ NYUST_Thesis_LaTeX/
 ```
 
 ---
-### 軟體與開發環境 (Software Frameworks)
-* **作業系統 (OS)**: macOS Sequoia
-* **程式語言 (Programming Language)**: Python 3.12.10
-* **深度學習框架 (DL Framework)**: Keras 3.10.0 / TensorFlow
-* **GPU 硬體加速插件 (Acceleration Plugin)**: `tensorflow-metal` (完全啟用 M4 Max GPU 進行神經網路加速)
-
----
 
 ## 🛠️ LaTeX 環境需求與字型設定 / Requirements & Font Configurations
 
