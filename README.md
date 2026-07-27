@@ -3,6 +3,7 @@
 
 ---
 
+```text
 NYUST_Thesis_LaTeX/
 ├── main.tex                    # 碩論 LaTeX 主檔 (含封面、中文/英文摘要、致謝、內文與頁面格式設定)
 ├── references.bib              # BibLaTeX 參考文獻資料庫 (APA 7th 格式)
@@ -16,6 +17,7 @@ NYUST_Thesis_LaTeX/
     ├── parkinson.png           # 帕金森氏症患者螺旋圖範例
     ├── batch8_grid/            # Batch Size = 8 之 Grid Search 損失函數圖
     └── batch32_grid/           # Batch Size = 32 之 Grid Search 損失函數圖
+```
 
 ---
 ### 軟體與開發環境 (Software Frameworks)
@@ -58,9 +60,12 @@ latexmk -xelatex main.tex
 
 # 清除編譯產生的中間檔
 latexmk -c
+```
 
 ### 方法二：手動分步編譯 (Manual Steps)
+```bash
 xelatex main.tex      # 第一編譯：生成 auxiliary 檔案
 biber main            # 解析 references.bib 參考文獻
 xelatex main.tex      # 第二編譯：嵌入文獻與引註
 xelatex main.tex      # 第三編譯：修正目錄與頁碼交叉引用
+```
