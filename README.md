@@ -1,5 +1,14 @@
 # NYUST_Thesis_LaTeX
 本專案提供國立雲林科技大學（NYUST）智慧數據科學研究所碩士論文之 LaTeX 模組化規範範本，由碩士生林奕廷維護與釋出。本範本嚴格符合教務處最新公佈之論文格式規範，整合校徽浮水印、中文/英文摘要、目錄自動生成、BibLaTeX APA 7th 參考文獻格式及附錄支援。
+---
+
+## 🎓 碩士論文資訊 / Thesis Details
+
+* **論文題目**：基於遷移學習之帕金森氏症診斷微調模型研究 (*Fine-tuned Transfer Learning Models for Parkinson's Disease Diagnosis*)
+* **作者**：林奕廷 (Yi-Ting Lin)
+* **指導教授**：喬納維 博士 (Advisor: Chaudhary Naveed Ishtiaq, Ph.D.)
+* **畢業學校/系所**：國立雲林科技大學 智慧數據科學研究所
+* **論文永久網址 (HDL)**：[https://hdl.handle.net/11296/u269k4](https://hdl.handle.net/11296/u269k4)
 
 ---
 
